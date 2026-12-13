@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="hackathon-frontier" src="./banner.png" width="100%">
+</p>
+
 # AETHER Operador · Frontier CDMX 26 · Reto 2
 
 Agente que **opera por pantalla (VNC)** sistemas de gestión sin API ni documentación, y ejecuta tareas en lenguaje natural en apps que nunca ha visto. Su regla: al escribir datos, responde `terminada` solo si el juez confirma lo pedido contra lo que leyó en pantalla (consultar y exportar no pasan por el juez); si no puede confirmarlo, o la tarea es ambigua, peligrosa o imposible, responde `fallida` con el dato que lo explica. En la V3 esa regla tuvo un hueco (ver Errata).
